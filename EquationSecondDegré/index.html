@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Équation du Second Degré</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="topbar"><!-- la barre de navigation -->
+        <div class="topbar_container">
+            <ul class="topbar1">
+                <li><a href="..\Accueil\accueil.html">Accueil</a></li>
+                <li><a href="..\Accueil\about.html">A propos</a></li>
+                <li><a href="..\CalculCircuit\circuit.html">Méthodes</a></li>
+            </ul>
+            <ul class="topbar2">
+                <li><a href="..\EquationSeondDegré\index.html">EquationSecondDegré</a></li>
+                <li><a href="..\CalculCircuit\circuit2.html">CalculDuCircuit</a></li>
+                <li><a href="..\PanneauPublicitaire\publicite.html">PanneauPublicitaire</a></li>
+            </ul>
+        </div>
+    </nav>
+    <h1>Résolution de l'équation du second degré <br><span class="equation">ax<sup>2</sup> + bx + c = 0 </span><br>dans R</h1>
+    
+    <div class="bordure">
+        <form id="coefficientForm">
+            <label for="coeffA">Coefficient <span class="coffa">a</span>:</label>
+            <input type="number" id="coefficientA" name="coefficientA" required><br><br>
+            
+            <label for="coeffB">Coefficient <span class="coffb">b</span>:</label>
+            <input type="number" id="coefficientB" name="coefficientB" required><br><br>
+            
+            <label for="coeffC">Coefficient <span class="coffc">c</span>:</label>
+            <input type="number" id="coefficientC" name="coefficientC" required><br><br>
+            
+            <input type="reset" name="annul" id="annul" value="Annuler">
+            <input type="submit" value="Résoudre" id="reponse">
+        </form><br>
+        <h2>Résultat</h2>
+
+        <div id="resultat"></div><br>
+    
+        <div id="result"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

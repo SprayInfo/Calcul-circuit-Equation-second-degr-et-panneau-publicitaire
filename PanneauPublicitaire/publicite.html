@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Publicité</title>
+<link rel="stylesheet" href="publicite.css">
+<style>
+    #slideshow {
+        position: relative;
+        left: 500px;
+        width: 1000px;
+        height: 300px;
+        overflow: hidden;
+    }
+    #slideshow img {
+        position: absolute;
+        left: 500;
+        width: 500px;
+        height: 100%;
+        opacity: 0;
+        transition: opacity 1s ease-in-out;
+    }
+    #slideshow img.active {
+        opacity: 1;
+    }
+    .titre{
+        text-align: center;
+        color: rgba(255, 30, 0, 0.89);
+        position: relative;
+        left: 50px;
+        font-size: 50px;
+    }
+</style>
+</head>
+<body>
+    <nav class="topbar"><!-- la barre de navigation -->
+        <div class="topbar_container">
+            <ul class="topbar1">
+                <li><a href="..\Accueil\accueil.html">Accueil</a></li>
+                <li><a href="..\Accueil\about.html">A propos</a></li>
+                <li><a href="..\CalculCircuit\circuit.html">Méthodes</a></li>
+            </ul>
+            <ul class="topbar2">
+                <li><a href="..\EquationSeondDegré\index.html">EquationSecondDegré</a></li>
+                <li><a href="..\CalculCircuit\circuit2.html">CalculDuCircuit</a></li>
+                <li><a href="..\PanneauPublicitaire\publicite.html">PanneauPublicitaire</a></li>
+            </ul>
+        </div>
+    </nav><br><br>
+<div id="slideshow">
+    <img src="..\Images\gateau1.jpg" class="active">
+    <img src="..\Images\gateau2.jpg">
+    <img src="..\Images\gateau3.jpg">
+    <img src="..\Images\gateau4.jpg">
+    <img src="..\Images\gateau5.jpg">
+    <img src="..\Images\gateau6.jpg">
+    <img src="..\Images\gateau7.jpg">
+    <img src="..\Images\gateau8.jpg">
+    <img src="..\Images\gateau9.jpg">
+</div><br>
+<h1 class="titre">
+    Andramo de zahao fa <br>tsara ny mofomamy vita malagasy.
+</h1>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        let currentImage = 0;
+        const images = document.querySelectorAll("#slideshow img");
+        
+        function showImage(index) {
+            images.forEach(img => img.classList.remove("active"));
+            images[index].classList.add("active");
+        }
+
+        function nextSlide() {
+            currentImage = (currentImage + 1) % images.length;
+            showImage(currentImage);
+        }
+
+        setInterval(nextSlide, 2700);
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+.R1,.R2,.R3,.R4,.E{
+    font-weight: bold;
+}
+.loha{
+    text-align: center;
+}
+.cage{
+    border-style: ridge;
+    border-radius: 27px;
+    margin-left: 460px;
+    margin-right: 460px;
+    padding: 50px;
+    background-color:rgb(255, 102, 0);
+}
+.result{
+    text-decoration: underline;
+}
+html, body{
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+main{
+    width: 100%;
+}
+#titre{
+    text-align: center;
+    color: rgb(255, 102, 0);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+:root{
+    --color:rgb(255, 102, 0);
+    --background:#212529;
+}
+.topbar{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+    color: #fff;
+    background: var(--background);
+    position: sticky;
+    top: 0;
+}
+.topbar a{
+    color: inherit;
+    text-decoration: none;
+}
+.topbar ul{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.topbar li{
+    margin: 0 20px;
+}
+.topbar1 li{
+    margin:0 30px;
+}
+.topbar li, .topbar a{
+    display:flex;
+    height: 40px;
+    align-items: center;
+    transition: color .3s;
+}
+.topbar1{
+    background-color: var(--color);
+    padding-right: 20px;
+    padding-left: 20px;
+}
+.topbar2 a:hover{
+    color: var(--color);
+}
+.topbar1 a:hover{
+    color: var(--background);
+}
+.topbar_container{
+    margin-right: auto;
+}
+@media screen and (max-width:433px){
+    #titre{
+        font-size: 1.5em;
+    }
+}
+@media only screen and (min-width:600px){
+    .topbar_container{
+        display: flex;
+        justify-content: space-between;
+    }
+    .topbar{
+        font-size: 14px;
+    }
+}
+input{
+    padding: 6px;
+    width: 200px;
+    border-radius: 10px;
+}
+#annul, #reponse{
+    width: 310px;
+    margin-bottom: 15px;
+    height: 40px;
+    font-weight: bold;
+    font-size: 15px;
+    color: var(--color);
+}
+.question, .lois{
+    position: relative;
+    left: 400px;
+}
+#noeud,#mailles,#loisdohm,#methode{
+    font-weight: bold;
+    color: var(--color);
+}
+.question h1{
+    color: var(--color);
+}
+#validation,#validation2,#validation4,#validation6{
+    color: blue;
+    font-size: 20px;
+}
+#validation1,#validation3,#validation5{
+    color: white;
+    font-size: 20px;
+}
